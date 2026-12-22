@@ -1,9 +1,9 @@
 cask "termark" do
   arch arm: "-arm64", intel: ""
 
-  version "1.10.3"
-  sha256 arm:   "32060e872ec2de547990f2fd1773b7ee8566d49070243df8f3dbbbb4eb5a6b46",
-         intel: "080d96c9179478f4b9d806f54c1aeeb8a98603a5d3bb92754b350f6603a85af1"
+  version "1.10.4"
+  sha256 arm:   "26b093a187edb5c6fd8fead80465b3c87053589aa9999f0f9d0bf67dc500c712",
+         intel: "089cbb934b091e6daca2768a9c6b958d493836b71a0840595e9cd0af4fe130a2"
 
   url "https://f.next-terminal.com/termark/Termark-#{version}#{arch}.dmg",
       verified: "f.next-terminal.com/termark/"
